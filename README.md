@@ -17,6 +17,6 @@ NetRecon is a lightweight yet powerful command-line tool designed for ethical ha
 Clone the repository to your local machine and install the required dependencies:
 
 ```bash
-git clone [https://github.com/SENIN-KULLANICI-ADIN/NetRecon.git](https://github.com/SENIN-KULLANICI-ADIN/NetRecon.git)
+git clone [https://github.com/efemirik/NetRecon.git](https://github.com/efemirik/NetRecon.git)
 cd NetRecon
 pip install -r requirements.txt
